@@ -1,0 +1,216 @@
+{
+  "main": {
+    "id": "32aaf28499f9999b",
+    "type": "split",
+    "children": [
+      {
+        "id": "8ca96e665fc44238",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5772e542827c4fa9",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nova aba"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c4e8cc83c1f32a06",
+    "type": "split",
+    "children": [
+      {
+        "id": "4d1fd53c2f2fe1ac",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d33e0fa13a4f16d8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "23071f4e9fe45647",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "d3f0cf1f4b364f04",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c7a43d729c48c495",
+    "type": "split",
+    "children": [
+      {
+        "id": "1dc1af24463f5dd3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b8b778d4e7bee856",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "01 - Notas Permanentes/IA & Tecnologia/21st.dev.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para 21st.dev"
+            }
+          },
+          {
+            "id": "bb9ab5ff69402a57",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01 - Notas Permanentes/IA & Tecnologia/21st.dev.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para 21st.dev"
+            }
+          },
+          {
+            "id": "46103bdeea4a8951",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "69512825e6a0ccf7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "e4ca9c6e30f56558",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01 - Notas Permanentes/IA & Tecnologia/21st.dev.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de 21st.dev"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "5772e542827c4fa9",
+  "lastOpenFiles": [
+    "02 - Mapas de Conteúdo/MOC - IA & Tecnologia.md",
+    "00 - Hipocampo/IA & Tecnologia.md",
+    "03 - Arquivo/2026-04-01.md",
+    "03 - Arquivo/2026-03/2026-04-01.md",
+    "02 - Mapas de Conteúdo/MOC - Gastronomia & Estilo de Vida.md",
+    "Proteger o Patrimônio no Consumo de Luxo.md",
+    "01 - Notas Permanentes/Gastronomia & Estilo de Vida/Proteger o Patrimônio no Consumo de Luxo.md",
+    "01 - Notas Permanentes/Gastronomia & Estilo de Vida/Explorar Whisky por Categoria.md",
+    "01 - Notas Permanentes/Gastronomia & Estilo de Vida/Turfa (Peat) Confere Caráter Fumado.md",
+    "01 - Notas Permanentes/Gastronomia & Estilo de Vida/O Barril Faz 60-80% do Sabor (Whisky).md",
+    "01 - Notas Permanentes/Gastronomia & Estilo de Vida/Tipos de Whisky.md",
+    "01 - Notas Permanentes/Gastronomia & Estilo de Vida",
+    "01 - Notas Permanentes/IA & Tecnologia/Anthropic em Números (2026).md",
+    "01 - Notas Permanentes/IA & Tecnologia/Remote Control (Claude Code).md",
+    "01 - Notas Permanentes/IA & Tecnologia/21st.dev.md",
+    "03 - Arquivo/2026-03/2026-03-31.md",
+    "01 - Notas Permanentes/IA & Tecnologia/Bypass Permissions (Claude Code).md",
+    "01 - Notas Permanentes/IA & Tecnologia/Brand Assets (Claude Code).md",
+    "01 - Notas Permanentes/IA & Tecnologia/Vercel.md",
+    "01 - Notas Permanentes/IA & Tecnologia/Screenshot Loop (Claude Code).md",
+    "01 - Notas Permanentes/IA & Tecnologia/Automação vs Agentes IA.md",
+    "01 - Notas Permanentes/IA & Tecnologia/Context Rot.md",
+    "01 - Notas Permanentes/IA & Tecnologia/Heartbeat (Agentes IA).md",
+    "01 - Notas Permanentes/IA & Tecnologia/Zero-Human Company.md",
+    "01 - Notas Permanentes/IA & Tecnologia/The Board (modelo de liderança).md",
+    "01 - Notas Permanentes/IA & Tecnologia/Skills (Claude Code).md",
+    "01 - Notas Permanentes/IA & Tecnologia/Self-Healing Agêntico.md",
+    "03 - Arquivo/2026-03",
+    "00 - Hipocampo/IA & Tecnologia",
+    "Templates",
+    "02 - Mapas de Conteúdo"
+  ]
+}
