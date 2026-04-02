@@ -1,7 +1,7 @@
 ---
 tipo: moc
 area: IA & Tecnologia
-atualizado: 2026-03-31
+atualizado: 2026-04-02
 ---
 
 # MOC — Agentes de IA e Automação com Claude Code
@@ -19,6 +19,8 @@ Mapa central de tudo que aprendi sobre construção de workflows agênticos, orq
 
 - [[Firecrawl - Extração Web com IA]] — scraping, mapping, crawling, branding, screenshots via MCP; plano gratuito: 500 créditos
 - [[Paperclip - Orquestração de Times de Agentes]] — multi-agente, Soul + Tools + Heartbeat, hierarquia CEO→Equipe, humano como "The Board"
+- [[Trigger.dev - Hospedagem de Agentes na Nuvem]] — deploy com orquestração, sub-tasks, retries automáticos, dashboard visual; alternativa ao Modal para workflows complexos
+- [[Arquivos de Contexto como RAG-lite]] — fornecer `[api]_ref.md` na raiz do projeto reduz alucinações e força padrões corretos desde a 1ª iteração
 
 ## Padrões e Boas Práticas
 
@@ -30,6 +32,7 @@ Mapa central de tudo que aprendi sobre construção de workflows agênticos, orq
 | **Context rot** | Compactar conversa quando contexto passa de ~60% de capacidade |
 | **Linha de chegada** | Sempre definir condição de parada (ex: "pare com 75 resultados") |
 | **`.env` + Secrets** | Nunca colar API keys no chat — sempre arquivos de ambiente |
+| **Idempotência** | Search-before-Create + ID único da fonte (ex: Place ID) evita duplicatas em workflows recorrentes |
 
 ## Stack Recomendada
 
@@ -38,7 +41,8 @@ Claude Code (VS Code)
 ├── MCP Servers (Firecrawl, Gmail, etc.)
 ├── Skills (design, domínios específicos)
 ├── Framework WAT (workflows.md + tools.py)
-└── Deploy → Modal (agendamento / webhooks)
+├── Deploy → Modal (execuções simples / webhooks)
+└── Deploy → Trigger.dev (workflows complexos, sub-tasks, retries)
 
 Para times de agentes:
 └── Paperclip (CEO → Equipe, Heartbeats)
