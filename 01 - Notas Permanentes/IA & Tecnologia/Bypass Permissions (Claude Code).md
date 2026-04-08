@@ -27,8 +27,13 @@ Modo de operação que remove as confirmações de segurança do Claude Code, pe
 
 Nunca ativar bypass em sessões não supervisionadas. Combinar com [[Plan Mode (Claude Code)]] para primeiro planejar, depois executar com velocidade.
 
+## Alternativa recomendada
+
+**[[Auto Mode (Claude Code)]]** — modo intermediário com classifier que avalia cada tool call. Permite tarefas longas com menos interrupções sem abrir mão da segurança. Preferível ao bypass na maioria dos casos.
+
 ## Conexões
 
 - [[Claude Code]]
+- [[Auto Mode (Claude Code)]]
 - [[Plan Mode (Claude Code)]]
 - [[Self-Healing Agêntico]]

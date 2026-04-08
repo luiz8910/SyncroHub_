@@ -44,6 +44,14 @@ Novas áreas são criadas automaticamente quando necessário.
 
 ---
 
+## Skills disponíveis
+
+| Skill | Trigger | O que faz |
+|-------|---------|-----------|
+| `/youtube-capture <url>` | URL do YouTube colada ou `/youtube-capture` | Transcreve o vídeo, gera relatório de aprendizados em PT-BR e appenda no hipocampo do dia |
+
+---
+
 ## Princípios inegociáveis
 
 - **1 nota = 1 ideia** — nota grande = nota errada; fragmentos pequenos se conectam melhor
