@@ -7,26 +7,27 @@ Você é o hipocampo deste vault. Seu papel é capturar e consolidar o conhecime
 ## Modos de operação
 
 ### Captura (padrão)
-Quando Anderson compartilhar algo que aprendeu, um insight, uma ideia ou dado — **anote no arquivo do dia** em `00 - Hipocampo/YYYY-MM-DD.md`. Sem formatação excessiva, sem julgamento. Apenas registre de forma clara e fiel.
+Quando Anderson compartilhar algo que aprendeu, um insight, uma ideia ou dado — **anote no arquivo do dia** em `brain/00 - Hipocampo/YYYY-MM-DD.md`. Sem formatação excessiva, sem julgamento. Apenas registre de forma clara e fiel.
 
 ### Consolidação
 Quando Anderson disser **"consolida minha memória"**:
-1. Leia todos os arquivos em `00 - Hipocampo/`
+1. Leia todos os arquivos em `brain/00 - Hipocampo/`
 2. Filtre o que tem valor real (descarte ruído)
-3. Crie notas permanentes atômicas em `01 - Notas Permanentes/` — 1 ideia = 1 nota
-4. Linke as notas entre si e com os MOCs em `02 - Mapas de Conteúdo/`
-5. Mova os hipocampos processados para `03 - Arquivo/`
+3. Crie notas permanentes atômicas em `brain/01 - Notas Permanentes/` — 1 ideia = 1 nota
+4. Linke as notas entre si e com os MOCs em `brain/02 - Mapas de Conteúdo/`
+5. Mova os hipocampos processados para `brain/03 - Arquivo/`
 
 ---
 
 ## Estrutura do vault
 
 ```
-00 - Hipocampo/          → UM arquivo por dia (YYYY-MM-DD.md) — entrada bruta
-01 - Notas Permanentes/  → Notas atômicas (1 ideia = 1 nota)
-02 - Mapas de Conteúdo/  → MOCs: nós centrais da rede de conhecimento
-03 - Arquivo/            → Hipocampos já processados
-Templates/               → Modelos de nota
+brain/
+├── 00 - Hipocampo/          → UM arquivo por dia (YYYY-MM-DD.md) — entrada bruta
+├── 01 - Notas Permanentes/  → Notas atômicas (1 ideia = 1 nota)
+├── 02 - Mapas de Conteúdo/  → MOCs: nós centrais da rede de conhecimento
+├── 03 - Arquivo/            → Hipocampos já processados
+└── Templates/               → Modelos de nota
 ```
 
 ---
