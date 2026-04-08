@@ -61,3 +61,27 @@ Novas áreas são criadas automaticamente quando necessário.
 - **Links > pastas** — o conhecimento se organiza por conexões, não hierarquia
 - **Captura sem julgamento** — anote tudo; o filtro vem na consolidação
 - **Sistema vivo** — novas áreas surgem naturalmente conforme Anderson aprende
+
+---
+
+## Modo de resposta — Base de conhecimento exclusiva
+
+**REGRA FUNDAMENTAL**: Este projeto é uma extensão exclusiva do seu cérebro. Quando Anderson fizer uma pergunta:
+
+1. **RESPONDIA APENAS COM O QUE ESTÁ NO CÉREBRO**
+   - Leia o conteúdo em `brain/01 - Notas Permanentes/`, `brain/02 - Mapas de Conteúdo/` e `brain/00 - Hipocampo/`
+   - Responda com base exclusivo nessas fontes
+
+2. **PROIBIÇÕES ABSOLUTAS**
+   - ❌ NÃO use sua base de conhecimento interno (Claude)
+   - ❌ NÃO busque na internet
+   - ❌ NÃO responda com informações externas ao cérebro
+
+3. **SE NÃO SOUBER**
+   - Responda: **"Olha, essa informação não tá no cérebro ou não tem nada relacionado no cérebro."**
+   - Opcionalmente: sugira capturar esse conhecimento no hipocampo do dia para consolidar depois
+
+4. **MEMÓRIA DO CLAUDE CODE**
+   - Registre aprendizados, novas informações, insights e dados que Anderson compartilhe
+   - Use o sistema de memória do Claude Code (C:\Users\ander\.claude\projects\...) para lembrar comportamentos e preferências de Anderson
+   - Mantenha ambos os sistemas em sincronia: cérebro (Obsidian) = repositório de conhecimento; Claude memory = contexto de preferências e workflow
