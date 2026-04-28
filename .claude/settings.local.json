@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:centraldeatendimento.totvs.com)",
+      "Bash(git remote *)",
+      "Bash(ssh-keygen -t ed25519 -C leticiarcanjo@gmail.com -f __TRACKED_VAR__/.ssh/id_ed25519_syncrohub -N '')",
+      "Bash(git add *)"
+    ]
+  }
+}
